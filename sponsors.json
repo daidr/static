@@ -1,13 +1,5 @@
 [
   {
-    "name": null,
-    "login": "Voltansky",
-    "avatar": "https://avatars.githubusercontent.com/u/49253347?u=6cfbb395e5986b6920324d724717fd664b3c7a90&v=4",
-    "amount": 1,
-    "link": "https://github.com/Voltansky",
-    "org": false
-  },
-  {
     "name": "Xiwangly",
     "login": "xiwangly2",
     "avatar": "https://avatars.githubusercontent.com/u/59991942?u=ffc780f8e490a71fae8db6ab3b92a2d90838b55f&v=4",
@@ -26,7 +18,7 @@
   {
     "name": "enkdevur",
     "login": "gilangabdian",
-    "avatar": "https://avatars.githubusercontent.com/u/189948849?u=361b78feeab26c68fe84afe9aec69968145ea2af&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/189948849?u=505f69eb39fede4342fdd504ca364af9df337e4b&v=4",
     "amount": -1,
     "link": "https://github.com/gilangabdian",
     "org": false
@@ -53,6 +45,14 @@
     "avatar": "https://avatars.githubusercontent.com/u/21241234?u=cf5aa098adeff67fbea0c7684db60b66ff2d7e18&v=4",
     "amount": -1,
     "link": "https://github.com/yesRedream",
+    "org": false
+  },
+  {
+    "name": null,
+    "login": "Voltansky",
+    "avatar": "https://avatars.githubusercontent.com/u/49253347?u=6cfbb395e5986b6920324d724717fd664b3c7a90&v=4",
+    "amount": -1,
+    "link": "https://github.com/Voltansky",
     "org": false
   },
   {
